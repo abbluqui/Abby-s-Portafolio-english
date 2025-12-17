@@ -553,156 +553,97 @@ return;}
 const info = {
 
   "Dragon Fest": {
-
-    text: "Una experiencia en realidad virtual programada por mí, aquí cada dinámica y activivad de la Universidad Carolina cobra vida. Cada detalle fue pensado para ofrecer una simulación inmersiva, educativa, bonita y divertida.",
-
+    text: "A virtual reality experience programmed by me, where each dynamic and activity of Universidad Carolina comes to life. Every detail was carefully designed to offer an immersive, educational, visually appealing, and fun simulation.",
     mediaType: "video",
-
     src: "/videos/dragon_fest.mp4",
-
   },
 
   "IVED": {
-
-    text: "Un simulador odontológico desarrollado en Unity donde cada mesh se deforma en tiempo real al momento de que el usuario interactua con ciertos objetos . Todo el sistema de deformación y las interacciones fueron programadas por mí, combinando precisión técnica y diseño inmersivo para crear una experiencia educativa y práctica",
-
+    text: "A dental simulator developed in Unity where each mesh deforms in real time as the user interacts with specific objects. The entire deformation system and interactions were programmed by me, combining technical precision with immersive design to create an educational and hands-on experience.",
     mediaType: "video",
-
     src: "/videos/ived_video.mp4",
-
   },
 
   "DOLLHEAD": {
-
-    text: "Una escultura 3D esculpida en ZBrush que representa la imperfección y la fragilidad en una cabeza de porcelana fina y perfecta pero oculto,  un rostro melancólico, mostrando las máscaras que usamos frente al mundo y lo que sentimos por dentro.",
-
+    text: "A 3D sculpture sculpted in ZBrush that represents imperfection and fragility within a fine, seemingly perfect porcelain head. Beneath the surface lies a melancholic face, revealing the masks we show to the world and what we truly feel inside.",
     mediaType: "image",
-
-    src: "/images/dollhead1.webppng",
-
+    src: "/images/dollhead1.webp",
   },
 
   "EYECLOWN": {
-
-    text: "Payaso 3D diseñado en ZBrush, pensado para Halloween. Su rostro de cera carece de ojos completos, simbolizando la búsqueda de lo imposible y la imperfección. La pieza combina elementos lúdicos y perturbadores, mostrando cómo la vulnerabilidad puede coexistir con lo artístico y lo inquietante.",
-
+    text: "A 3D clown designed in ZBrush for Halloween. Its wax-like face lacks fully formed eyes, symbolizing the pursuit of the impossible and imperfection. The piece blends playful and unsettling elements, showing how vulnerability can coexist with the artistic and the eerie.",
     mediaType: "image",
-
     src: "/images/EyeClown.webp",
-
   },
 
   "About me": {
-
-    text: "Soy Abby Luques Garcia, estudiante de la Licenciatura en Creatividad Tecnológica, especializandome en programación front-end y back-end. Me encanta explorar nuevas habilidades y ver cómo mis ideas cobran vida en proyectos funcionales y creativos. Para mí, cada desafío creativo es una oportunidad de aprendizaje y crecimiento.",
-
+    text: "I am Abby Luques Garcia, a student pursuing a Bachelor’s degree in Technological Creativity, specializing in front-end and back-end development. I enjoy exploring new skills and seeing how my ideas come to life through functional and creative projects. For me, every creative challenge is an opportunity to learn and grow.",
     mediaType: "image",
-
     src: "/images/yo.webp",
-
   },
 
-   "Nave": {
-
-    text: "Nave modelada en Blender. Este proyecto me permitió experimentar con la combinación de hard surface y formas orgánicas. Cada detalle, desde los cortes hasta las proporciones, fue un reto creativo que me ayudó a mejorar mi habilidad para equilibrar precisión técnica con estética visual. Un excelente ejercicio de práctica y exploración del modelado 3D.",
-
+  "Spaceship": {
+    text: "A spaceship modeled in Blender. This project allowed me to experiment with the combination of hard surface and organic shapes. Every detail, from the cuts to the proportions, was a creative challenge that helped me improve my ability to balance technical precision with visual aesthetics. An excellent exercise in practice and 3D modeling exploration.",
     mediaType: "image",
-
     src: "/images/Nave_4.webp",
-
   },
 
   "Refri": {
-
-    text: "Robot modelado en Blender. Me encantó experimentar con las formas y ver cómo poco a poco lograba que cada pieza fuera congruente con el concept original. Este proyecto me permitió mejorar mi control sobre la geometría y la coherencia visual del modelo.",
-
+    text: "A robot modeled in Blender. I enjoyed experimenting with shapes and gradually achieving consistency between each piece and the original concept. This project helped me improve my control over geometry and the overall visual coherence of the model.",
     mediaType: "image",
-
     src: "/images/refri_1.webp",
-
   },
 
   "Porcelain Doll": {
-
-    text: "Dibujo digital de una muñeca de porcelana. Su curiosidad la impulsa a explorar, pero su fragilidad la mantiene cautelosa. Esta obra refleja la tensión entre el deseo de descubrir y el miedo a romperse, mostrando delicadeza y vulnerabilidad en cada trazo.",
-
+    text: "A digital illustration of a porcelain doll. Her curiosity drives her to explore, yet her fragility keeps her cautious. This piece reflects the tension between the desire to discover and the fear of breaking, conveying delicacy and vulnerability in every stroke.",
     mediaType: "image",
-
     src: "/images/Payaso1.webp",
-
   },
 
   "Clown Tears": {
-
-    text: "Este payaso que mira hacia el futuro con incertidumbre, preguntandose que pasará después. La ilustración revela miedo, dudas, cansancio...",
-
+    text: "A clown gazing into the future with uncertainty, wondering what comes next. The illustration reveals fear, doubt, and exhaustion.",
     mediaType: "image",
-
     src: "/images/Payaso2.webp",
-
   },
 
-  "Payaso 3": {
-
-    text: "Ilustración de un payaso triste, agotado por la monotonía de su vida. Sus ojos y postura cuentan historias de experiencias que nunca vivió, atrapado en la rutina de su papel, y mostrando la tristeza que lleva consigo cada día.",
-
+  "SadClown": {
+    text: "An illustration of a sad clown, worn down by the monotony of daily life. His eyes and posture tell stories of experiences never lived, trapped in routine and carrying the sadness of his role every day.",
     mediaType: "image",
-
     src: "/images/Payaso3.webp",
-
   },
 
   "Angel": {
-
-    text: "Un ángel ilustrada en un momento de asombro, atrapada en un momento de sorpresa, capturando así su inocencia y maravilla ante algo que aun no comprende.",
-
+    text: "An illustrated angel captured in a moment of fear and surprise, reflecting innocence and wonder in the face of something not yet understood.",
     mediaType: "image",
-
     src: "/images/Angel.webp",
-
   },
 
   "Landscape": {
-
-    text: "Un paisaje de montañas que captura un momento de tranquilidad, cada detalle transmite paz con trazos sutiles, te puedes perder un rato pensando en la quietud que habría ahí. ",
-
+    text: "A mountain landscape that captures a moment of tranquility. Every detail conveys peace through subtle strokes, inviting the viewer to pause and get lost in the stillness of the scene.",
     mediaType: "image",
-
     src: "/images/Landscape.webp",
-
   },
 
-  "Maruchan sopart": {
-
-    text: "Soprart es un concurso de arte que hace Maruchan para visibilizar el talento mexicano. Me inspiré a crear una obra que pudiera conectar con la gente, al crear una situacion que muchos mexicanos han vivido. ",
-
+  "Maruchan Sopart": {
+    text: "Sopart is an art competition organized by Maruchan to showcase Mexican talent. I was inspired to create a piece that could connect with people by portraying a situation many Mexicans have experienced.",
     mediaType: "image",
-
     src: "/images/Sopart.webp",
-
   },
 
   "Cocacolastic": {
-
-    text: "Una práctica de anuncio dentro de After Effects para entender mejor las curvas de animación. fue un ejercicio divertido para entender los ritmos visuales, trancisiones y la fluidez.",
-
+    text: "An advertising practice created in After Effects to better understand animation curves. It was a fun exercise to explore visual rhythm, transitions, and motion fluidity.",
     mediaType: "video",
-
     src: "/videos/CocaCola.mp4",
-
   },
 
-  "Mosaico": {
-
-    text: "Un juego visual desarrollado en After Effects,aunque el proceso fue complicado, pues no sabia como crear los movimientos, pero luego, todo fluyó y pude hacer este efecto hipnótico.",
-
+  "Mosaic": {
+    text: "A visual game developed in After Effects. Although the process was challenging at first, as I struggled with creating the movements, everything eventually flowed, allowing me to achieve this hypnotic effect.",
     mediaType: "video",
-
     src: "/videos/Moisaico.mp4",
-
   },
 
 };
+
 
 
 
@@ -1073,10 +1014,11 @@ return (
     <Group x={1570} y={970} onClick={() => { const centerWorld = getViewportCenterWorld(); setInfoPosition({x:centerWorld.x-200, y:centerWorld.y-230}); setUiScale(1 / centerWorld.scale); handleFrameClick("Payaso 3") }}  {...hoverProps("Payaso 3")}>
 
         <Rect width={350} height={350} fill="#CDDBF9" shadowColor="#2C2C34" shadowBlur={8}shadowOffsetY={4}/>
+        <Text text="SadClown" x={10} y={55} fontSize={10} fill="#4965AF" fontFamily="Quicksand"/>
 
         <ImageInKonva src="/images/PelonClown_frame.webp" width={350} height={350} />
 
-        <Text text="Payaso 3" x={10} y={55} fontSize={10} fill="#4965AF" fontFamily="Quicksand"/>
+        
 
     </Group>
 
@@ -1160,7 +1102,7 @@ return (
     <Group x={1210} y={350} >   
         <Text text="Tuto" x={10} y={55} fontSize={10} fill="#4965AF" fontFamily="Quicksand"/>
         <Rect width={150} height={150} fill="#CDDBF9" shadowColor="#2C2C34" shadowBlur={8}shadowOffsetY={4}/>
-        <ImageInKonva src="/images/tuto.webp" width={150} height={150} />
+        <ImageInKonva src="/images/tut.webp" width={150} height={150} />
     </Group>
 
 
@@ -1351,7 +1293,7 @@ return (
 </Group>
 
 <Group x={1080} y={670}>
-   <ImageInKonva src="/images/notita.webp" width={200} height={130} offsetX={110} offsetY={110} />
+   <ImageInKonva src="/images/nota.webp" width={200} height={130} offsetX={110} offsetY={110} />
 
 </Group>
 
@@ -1433,7 +1375,7 @@ return (
 
     <Group x={2660} y={100}>
 
-      <Text text="Holi" x={55} y={7} fontSize={12} fill="#4965AF" fontFamily="Nanum pen script"/>
+      <Text text="Hi!" x={55} y={7} fontSize={12} fill="#4965AF" fontFamily="Nanum pen script"/>
 
          <ImageInKonva src="/images/tiquito.webp" width={130} height={130} />
 
